@@ -7,7 +7,7 @@ Este projeto é uma das minhas entregas na participação no **ONE (Oracle Next 
 Este desafio visa desenvolver habilidades em **analise e visualização de dados** através da linguagem de programação python, aplicando conceitos-chave como o **uso das bibliotecas pandas, numpy e matplotlib.pyplot**.
 
 
-## 🚀 Sobre o projeto: Analise das lojas Alura Store
+## 🚀 Sobre o projeto: Analise dos clientes da TelecomX
 
 O projeto consiste em analisar dados de clientes de uma empresa de telecomunicações para entender o fenômeno de evasão de clientes (Churn). A análise explora tanto o perfil dos clientes quanto os serviços contratados, buscando identificar padrões de cancelamento e insights que possam apoiar estratégias de retenção. 
 
